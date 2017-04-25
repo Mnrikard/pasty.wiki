@@ -7,7 +7,7 @@
 You can either download the repo to your local directory and run
 `pasty install -g`
 
-or you can refer the official npm package `npm install pasty-clipboard-editor -g`
+or you can refer the [official npm package](https://www.npmjs.com/package/pasty-clipboard-editor) `npm install pasty-clipboard-editor -g`
 
 The global flag is preferred because this is a console application that is most useful when available globally.
 
