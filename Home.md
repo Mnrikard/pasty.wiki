@@ -17,7 +17,7 @@ Most developers have a need to transform their strings into and out of different
 
 Pasty is here to minimize those steps.  Since the aforementioned process involves copy/paste/copy/paste, we can just edit the text that's already on the clipboard.  Your steps become 1. copy the string, 2. run pasty commands, 3. paste back into your application with the updated values.
 
-Pasty's strength is in it's user-defined-functions.  If you are constantly replacing s/foo/bar/g with some process that you routinely go through, create a function named something like `foothebar` and then you can run `pasty foothebar`.  Check out the example pasty.json file for ideas on what you can do with user defined functions.
+Pasty's strength is in it's user-defined-functions.  If you are constantly replacing s/foo/bar/g with some process that you routinely go through, create a function named something like `foothebar` and then you can run `pasty foothebar`.  Check out the example [pasty.json](https://github.com/Mnrikard/pasty/blob/master/pasty.json) file for ideas on what you can do with user defined functions.
 
 ## How to pasty
 
