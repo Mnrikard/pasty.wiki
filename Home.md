@@ -41,3 +41,5 @@ Several of the editors take switches to redirect how they do what they do.  If y
 | -G     | Do NOT globally find matches              |
 
 Other editors provide a "reverse" option which is the switch `-r`, but usually it's more understandable to write the opposite word (use `xmldecode` instead of `xmlencode -r`).
+
+Switches can be combined together like `pasty [function] -grim` which will match **g**lobal/**i**nsensitive/**m**ultiline and do the **r**everse of whatever function you were running.
