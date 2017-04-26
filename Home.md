@@ -30,7 +30,7 @@ For example: in VIM, just type `:%!pasty columnAlign` to align your buffer up by
 
 There are many editors available by default, each accepting zero or more arguments passed in through the terminal.  If you are looking for help, type `pasty help`.  If you are looking for specific help on a function type `pasty help functionName` where `functionName` is the name of the function you want to get help on.
 
-Several of the editors take switches to redirect how they do what they do.  If you are working on grep, rep, or any other editor that accepts a regulare expression, you can use the following switches to control the pattern:
+Several of the editors take switches to redirect how they do what they do.  If you are working on grep, rep, or any other editor that accepts a regular expression, you can use the following switches to control the pattern:
 
 | switch | meaning                                   |
 |--------|-------------------------------------------|
@@ -40,10 +40,10 @@ Several of the editors take switches to redirect how they do what they do.  If y
 | -I     | Do NOT ignore case when matching          |
 | -G     | Do NOT globally find matches              |
 
-Other editors provide a "reverse" option which is the switch `-r`, but usually it's more understandable to write the opposite word (use `xmldecode` instead of `xmlencode -r`).
+Some editors provide a "reverse" option which is the switch `-r`, but usually it's more understandable to write the opposite word (use `xmldecode` instead of `xmlencode -r`).
 
 Switches can be combined together like `pasty [function] -grim` which will match **g**lobal/**i**nsensitive/**m**ultiline and do the **r**everse of whatever function you were running.
 
 ## Special Notes
 
-Since typing quotation marks and tabs in the console is difficult (for me at least), pasty provides the ability to pass in \q for quotation marks and \t for tabs.
+Since typing quotation marks and tabs in the console is difficult (for me at least), pasty provides the ability to pass in `\q` for quotation marks and `\t` for tabs.
