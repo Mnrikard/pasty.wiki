@@ -63,14 +63,17 @@ echo "dGhpcyZ0aGF0Cg==" | pasty base64decode
 
 ## XML
 
-Pretty prints stuff that kind of looks like XML.  It tries it's best, as I'm sure you did when you wrote the crappy XML.  But hey, it will tab your XML even if it's not valid XML
+Pretty prints stuff that kind of looks like XML.  It tries it's best, as I'm sure you did when you wrote the pseudo-XML.  But hey, it will tab your XML even if it's not valid XML
 
-So, go and copy "<root>
+So, go and copy
+```
+"<root>
 <child1>
 <child2>
 </child1>
 </root/>
 extra text at the end"
+```
 
 and 'pasty xml' will turn it into the beautiful text:
 ```
@@ -98,6 +101,6 @@ It will by default use 2 spaces between columns, and delimit with a tab characte
 Example: 
 ```
 cat pipeDelimited.file | pasty align 2 "|"
->> col1   col2             col3
->> names  some other data  1234
+>> name   column2          age
+>> James  some other data  1234
 ```
