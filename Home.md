@@ -5,7 +5,7 @@
 ## Installation
 
 You can either download the repo to your local directory and run
-`pasty install -g`
+`npm install -g`
 
 or you can refer the [official npm package](https://www.npmjs.com/package/pasty-clipboard-editor) `npm install pasty-clipboard-editor -g`
 
