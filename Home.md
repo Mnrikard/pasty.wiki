@@ -21,7 +21,7 @@ Pasty's strength is in it's user-defined-functions.  If you are constantly repla
 
 ## How to pasty
 
-Install pasty globally.  If you are on Windows, you can just Win+R and type in that run box.  If you only have a terminal, you can use that.  Pasty utilizes xclip for Linux, pbcopy/paste for Mac and clip for Windows, so you should be able to access your specific clipboard.
+Install pasty globally.  If you are on Windows, you can just Win+R and type in that run box.  If you run Linux, you can `Alt+F2`. If you only have a terminal, you can use that.  Pasty utilizes xclip for Linux, pbcopy/paste for Mac and clip for Windows, so you should be able to access your specific clipboard.
 
 Pasty will also accept piped input and if so given will return piped output.  So you can `cat myfile | pasty xml > myfile` and it will pretty-print your file for you and copy it back into that file.
 
@@ -46,4 +46,4 @@ Switches can be combined together like `pasty [function] -grim` which will match
 
 ## Special Notes
 
-Since typing quotation marks and tabs in the console is difficult (for me at least), pasty provides the ability to pass in `\q` for quotation marks and `\t` for tabs.
+Since typing quotation marks and tabs in the console is difficult (for me at least), pasty provides the ability to pass in `\q` for quotation marks, `\t` for tabs and `\p` for pipes.
