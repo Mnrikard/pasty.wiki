@@ -32,13 +32,15 @@ There are many editors available by default, each accepting zero or more argumen
 
 Several of the editors take switches to redirect how they do what they do.  If you are working on grep, rep, or any other editor that accepts a regular expression, you can use the following switches to control the pattern:
 
-| switch | meaning                                   |
-|--------|-------------------------------------------|
-| -m     | Multi-line regex matching                 |
-| -i     | Ignore case when matching (on by default) |
-| -g     | Globally find matches (on by default)     |
-| -I     | Do NOT ignore case when matching          |
-| -G     | Do NOT globally find matches              |
+| switch | meaning                                                         |
+|--------|-----------------------------------------------------------------|
+| -m     | Multi-line regex matching                                       |
+| -i     | Ignore case when matching (on by default)                       |
+| -g     | Globally find matches (on by default)                           |
+| -I     | Do NOT ignore case when matching                                |
+| -G     | Do NOT globally find matches                                    |
+| -r     | Do the function in reverse                                      |
+| -L     | Special for GREP, match just the matches and not the whole line |
 
 Some editors provide a "reverse" option which is the switch `-r`, but usually it's more understandable to write the opposite word (use `xmldecode` instead of `xmlencode -r`).
 
