@@ -5,7 +5,7 @@ Pasty uses your pasty.json file to get its settings.
 Tabs should always be a single character (ASCII 9).  However, if you are a practitioner of evil and want it to be a certain number of spaces, you can set that value here
 
 ```
-	"tabString":"       ",
+	"tabString":"      ",
 ```
 
 ## Plugins
