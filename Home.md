@@ -46,6 +46,12 @@ Some editors provide a "reverse" option which is the switch `-r`, but usually it
 
 Switches can be combined together like `pasty [function] -grim` which will match **g**lobal/**i**nsensitive/**m**ultiline and do the **r**everse of whatever function you were running.
 
+## Pasty in action
+
+Pasty will work on your clipboard, so its macros work for any text editor.
+
+![Pasty running in xed](img/AnyEditor.gif)
+
 ## Special Notes
 
 Since typing quotation marks and tabs in the console is difficult (for me at least), pasty provides the ability to pass in `\q` for quotation marks, `\t` for tabs and `\p` for pipes.
