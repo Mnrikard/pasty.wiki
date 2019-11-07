@@ -77,3 +77,30 @@ exports.edit=function(input, switches){
 ## User-Defined Functions
 
 And of course you can still write user-defined functions inside of your pasty.json file.  You can even include the new plugin functions that you just wrote in there as well.
+
+User defined functions belong in the top level variable: `savedCommands`
+
+Here's the example:
+```JSON
+{
+	"tabString": "\t",
+	"pluginsDirectory": "~/pastyPlugins",
+	"savedCommands": [
+		{
+			"name": "hamburger",
+			"description": "hungry?",
+			"commands": [
+				{
+					"name": "settext",
+					"args": [
+						"🍔"
+					]
+				}
+			]
+		}
+	]
+}
+```
+
+And then you could run "pasty hamburger" and come back with a tasty meal.
+
